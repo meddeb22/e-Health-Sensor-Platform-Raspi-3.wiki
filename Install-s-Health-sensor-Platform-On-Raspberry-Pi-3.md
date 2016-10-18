@@ -163,5 +163,15 @@ Press CTRL+X to exit and save the file.
 	`return (0);`
    `}`
 
+##12-Compile the ArduPi Code : 
 
+`g++ -c arduPi.cpp -o arduPi.o`
+
+##13- Compile your Own Code : 
+
+`g++ -lrt -lpthread prog.cpp arduPi.o -o prog `
+
+##14- Run your program : 
+
+`./prog`
 
