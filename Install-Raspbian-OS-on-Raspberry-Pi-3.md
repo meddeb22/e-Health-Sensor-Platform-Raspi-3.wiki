@@ -17,7 +17,8 @@ Run as administrator.
 
 4. Click Write and wait for the write to complete.
 
-5. if you want to get a static IP for your Raspberry Pi you can open the cmdline.txt and paste the folliwing line a the ### END OF THE FIRST LINE : 
+5. if you want to get a static IP for your Raspberry Pi you can open the cmdline.txt and paste the folliwing line a the  **END OF THE FIRST LINE** : 
+
  `ip=192.168.1.160:::255.255.255.0`
 5. Exit the imager and eject the SD card into the raspberry Pi slot .
 
