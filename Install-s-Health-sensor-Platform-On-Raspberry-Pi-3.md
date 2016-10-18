@@ -1,4 +1,4 @@
-
+![](http://www.hostingpics.net/viewer.php?id=5133581472527514382408061921911666889681o.jpg)
 
 
 In this tutorial I will explain how to work with e-Health Sensor Platform V2.0 .
@@ -97,7 +97,7 @@ Press CTRL+X to exit and save the file.
 
 ##13-copy/paste the code bellow : 
 
- `        #include < eHealth.h >`
+ `        #include "/home/pi/eHealth_raspberrypi_v2.0/eHealth.h"`
 
 `void setup() {`
   `eHealth.readBloodPressureSensor();`
@@ -175,3 +175,6 @@ Press CTRL+X to exit and save the file.
 
 `./prog`
 
+and you get something  like this 
+
+![](http://www.hostingpics.net/viewer.php?id=5133581472527514382408061921911666889681o.jpg)
