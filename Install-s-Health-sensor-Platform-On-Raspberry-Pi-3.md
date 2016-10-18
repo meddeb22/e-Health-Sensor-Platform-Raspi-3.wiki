@@ -1,4 +1,4 @@
-![](http://www.hostingpics.net/viewer.php?id=5133581472527514382408061921911666889681o.jpg)
+
 
 
 In this tutorial I will explain how to work with e-Health Sensor Platform V2.0 .
@@ -165,16 +165,22 @@ Press CTRL+X to exit and save the file.
 
 ##12-Compile the ArduPi Code : 
 
-`g++ -c arduPi.cpp -o arduPi.o`
+`sudo g++ -c arduPi.cpp -o arduPi.o`
 
 ##13- Compile your Own Code : 
 
-`g++ -lrt -lpthread prog.cpp arduPi.o -o prog `
+`sudo g++ -lrt -lpthread prog.cpp arduPi.o -o prog `
 
 ##14- Run your program : 
 
-`./prog`
+`sudo ./prog`
 
 and you get something  like this 
 
-![](http://www.hostingpics.net/viewer.php?id=5133581472527514382408061921911666889681o.jpg)
+![](https://s9.postimg.org/c06qzs2e7/14725275_1438240806192191_1666889681_o.jpg)
+
+
+
+If you've got any problem , Contact me on : 
+
+`meddebimtiezz@gmail.com`
