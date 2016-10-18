@@ -7,7 +7,7 @@ In this tutorial I will explain how to work with e-Health Sensor Platform V2.0 .
 ## I. INTRODUCTION : 
 
 The e-Health Sensor Shield V2.0 allows Raspberry Pi users to perform biometric and medical applications where body monitoring is needed by using 10 different sensors:
- pulse
+ -pulse
  - Oxygen in blood (SPO2)
  - Airflow (breathing) 
  - Body temperature
